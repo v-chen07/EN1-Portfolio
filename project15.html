@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Whack-a-Pirate</title>
+    <link rel="stylesheet" href="./project.css">
+</head>
+<body>
+
+    <header class="header">
+        <nav class="navbar">
+            <a href="./index.html" class="active">Home</a>
+        </nav>
+    </header>
+
+    <div class="proj-container">
+
+        <h1 class="proj-header">Project Portfolio</h1>
+
+        <div class="proj-video-container">
+            <iframe src="https://www.youtube.com/embed/rxlg8OavYwM?mute=1" title="Whack-a-Pirate video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+
+        <div class="proj-desc">
+            <p>Whack-a-Pirate is an interactive robotics game inspired by the classic Whack-a-Mole. Players race against time to hit popping-up pirate heads and move their ships toward the finish line. The game consists of two laser-cut wooden boxes, each representing a pirate ship. Both boxes are mounted on LEGO cars, allowing them to move forward as players successfully hit the pirate targets. Inside each box are three pirate hands attached to LEGO beams, which are controlled by motors to simulate pirate heads randomly popping up and down.</p>
+
+            <p>Each pirate beam rotates approximately 100 degrees to make the pirate heads pop up. When a player hits a head, the motor detects a 20-degree change in its position and registers it as a successful hit. Each pirate head is assigned a randomized waiting time between 1 and 4 seconds before popping up. Once raised, the head also stays up for a randomly generated duration of 1 to 4 seconds before going back down.</p>
+
+            <p>The player's reaction speed affects how far their ship moves forward. The faster a player hits a pirate head after it pops up, the farther their boat travels. Each successful hit is translated into a specific number of motor rotations, determining how far the LEGO car moves. The system also limits the total number of rotations so that the boat stops once it reaches the finish line.</p>
+
+            <p>The objective of Whack-a-Pirate is to be the first player to move their ship to the end of the course. By combining mechanical movement, motor sensors, randomized timing, and reaction-based scoring, the project creates an interactive game that tests players' speed, coordination, and reflexes.</p>
+        </div>
+
+    </div>
+
+</body>
+</html>
